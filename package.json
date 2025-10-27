@@ -50,9 +50,9 @@
     "input-otp": "^1.4.2",
     "lucide-react": "^0.462.0",
     "next-themes": "^0.3.0",
-    "react": "^19.2.0",
+    "react": "^18.3.1",
     "react-day-picker": "^8.10.1",
-    "react-dom": "^19.2.0",
+    "react-dom": "^18.3.1",
     "react-hook-form": "^7.65.0",
     "react-resizable-panels": "^2.1.9",
     "react-router-dom": "^6.30.1",
@@ -81,5 +81,18 @@
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.38.0",
     "vite": "^5.4.21"
-  }
+  },
+  "description": "**URL**: https://lovable.dev/projects/4a4cb5b9-ea65-4625-bf8c-172d94a70f71",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MennaTuallahmohamed/ahmedhr.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MennaTuallahmohamed/ahmedhr/issues"
+  },
+  "homepage": "https://github.com/MennaTuallahmohamed/ahmedhr#readme"
 }
